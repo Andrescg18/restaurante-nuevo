@@ -1,0 +1,291 @@
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  background-color: #fff8f0;
+  color: #333;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Trebuchet MS', sans-serif;
+  margin-bottom: 10px;
+}
+
+
+header {
+  background: #c1272d;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+nav {
+  margin-top: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #000000;
+  text-decoration: underline;
+}
+
+
+.hero {
+  background:  no-repeat center center/cover;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+
+.btn {
+  display: inline-block;
+  background: #57c3ee;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn:hover {
+  background: #e68900;
+  transform: scale(1.05);
+}
+
+
+.about {
+  padding: 50px 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+}
+
+.about img {
+  max-width: 600px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+
+.portfolio {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 40px;
+}
+
+.titulo-menu {
+  text-align: center;
+  display: block;
+  width: 100%;
+  margin-bottom: 20px; 
+}
+
+
+.card {
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 280px;
+  padding: 15px;
+  text-align: center;  
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 18px rgba(0,0,0,0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  width: 320px;
+  margin: 30px auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  margin: 10px 0;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.contact-form button {
+  background: #c1272d;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background: #a61d22;
+}
+
+/* 🔗 Redes Sociales */
+.social {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.social a {
+  margin: 0 12px;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.social a:hover {
+  color: #ffffff;
+}
+
+/* 📷 Galería */
+.galeria {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.galeria h2 {
+  color: #000000;
+  margin-bottom: 25px;
+}
+
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.galeria-grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.galeria-grid img:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 8px 16px rgba(0,0,0,0.25);
+}
+
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #fdf5f3;
+  color: #333;
+}
+
+.reserva-section {
+  max-width: 600px;
+  margin: 50px auto;
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+
+.titulo-reserva {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #000000; /* rojo estilo comida */
+}
+
+.form-reserva {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-reserva label {
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+.form-reserva input,
+.form-reserva textarea {
+  margin-top: 6px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: border 0.3s;
+}
+
+.form-reserva input:focus,
+.form-reserva textarea:focus {
+  border: 1px solid #b22222;
+  outline: none;
+}
+
+.btn-reserva {
+  margin-top: 20px;
+  padding: 12px;
+  background: #b22222;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-reserva:hover {
+  background: #a11d1d;
+}
+
